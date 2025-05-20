@@ -1,24 +1,4 @@
 # PythonDB,Django 要約
-
-##  PythonDBプログラム
-### 第4章：モデルとマイグレーション
-	•	モデルは models.py に定義し、DjangoのORMでDBと連携。
-	•	makemigrations と migrate コマンドでテーブル作成。
-	•	objects.all(), objects.get(), objects.filter() でレコード操作。
-### 第5章：ルーティング（応用）
-	•	re_path() による正規表現ルーティング、name 引数によるURLの逆引きが可能。
-	•	404エラーなどのハンドリング方法やテンプレートのカスタマイズ例も紹介。
-### 第6章：クラスベースビュー
-	•	クラスベースビュー（CBV）では as_view() を使いビューとして扱う。
-	•	TemplateView, View を継承し、get() や post() を定義。
-### 第7章：フォームとバリデーション
-	•	forms.py に Form クラスを作成。
-	•	clean_<field>() や clean() メソッドで独自バリデーション実装。
-	•	テンプレートでは {{ form }} や form.as_table で表示可能。
-
-### 第8章：Webアプリの脆弱性と対策
-	•	XSS、SQLインジェクション、CSRF攻撃などの概要とDjangoでの防止策を紹介。
-
 ## Django
 ### 第1章：Django概要とプロジェクト構成
 	•	DjangoはPython製のWebフレームワークで、「MTV（Model, Template, View）」アーキテクチャを採用。
